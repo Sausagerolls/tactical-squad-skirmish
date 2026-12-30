@@ -1,7 +1,5 @@
-node_modules/
-dist/
-coverage/
-*.sqlite
-*.sqlite-*
-.env
 .DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/

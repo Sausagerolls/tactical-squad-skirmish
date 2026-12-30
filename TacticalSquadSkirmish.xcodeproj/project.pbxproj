@@ -1,0 +1,435 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05487DE00E3A9EB99C95106C /* SkirmishApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46F1304A83BE47077C59D488 /* SkirmishApp.swift */; };
+		22F4B9D1771576B7329959C8 /* BoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 881375E64B29BC53B2F111C6 /* BoardView.swift */; };
+		23D786A6E06AA3DD55B2AB44 /* MatchModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B392F9165299B457C6DB8EEB /* MatchModel.swift */; };
+		282FA2CC2A0BE9B298512611 /* SetupViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5380334DCBC8AA5CB1A21C /* SetupViews.swift */; };
+		3A21AE8F8EABBFE15C93AD19 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23B169CF5C6A21C436484D5C /* HomeView.swift */; };
+		51ED98A0C8947B5955F14665 /* MatchStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96BC358503FF6E3E2048819 /* MatchStorage.swift */; };
+		59D686E296A6B74A78B13E9D /* MatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C7F37E341F87D82CA840324 /* MatchView.swift */; };
+		6D3E0A58675936FE3873DF6E /* LANViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEC1AD0456815C9DDF27DDB1 /* LANViews.swift */; };
+		7EAC4CB74A85B395796C17B1 /* RulesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A5DB92FAC0E34FD4DD0E58F /* RulesView.swift */; };
+		A12680C82A646C1503FAB4CF /* SkirmishLAN in Frameworks */ = {isa = PBXBuildFile; productRef = 21DC4910F78C7B0E2D7B768F /* SkirmishLAN */; };
+		ACE269AAB8A3A7AEAA164675 /* UnitPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D7E4B9317F8B5C4BFE0D3DA /* UnitPanel.swift */; };
+		C63E25E17752318A23C07553 /* BoardLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E43D3D31DE67E04E95DEF2B /* BoardLayout.swift */; };
+		C6DCF589C838DF89CAA25064 /* LogText.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF98B847BD942F2A7C24393A /* LogText.swift */; };
+		E54E029ACA265B3018E8852B /* BoardCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01F678C85A3F4F18AFF6122F /* BoardCanvas.swift */; };
+		EABA8B39339835D91FD791AA /* SkirmishEngine in Frameworks */ = {isa = PBXBuildFile; productRef = E12B18C29C5C116DC5D92D95 /* SkirmishEngine */; };
+		EEAFAB0DBA62173BFB4AD836 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6D74506F181AF470FA97D709 /* Assets.xcassets */; };
+		F08FBD11EDEC850613647957 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8EA0AE28E90AE99B4B5B4A6 /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01F678C85A3F4F18AFF6122F /* BoardCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardCanvas.swift; sourceTree = "<group>"; };
+		0A5DB92FAC0E34FD4DD0E58F /* RulesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulesView.swift; sourceTree = "<group>"; };
+		23B169CF5C6A21C436484D5C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		46F1304A83BE47077C59D488 /* SkirmishApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkirmishApp.swift; sourceTree = "<group>"; };
+		4D5380334DCBC8AA5CB1A21C /* SetupViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupViews.swift; sourceTree = "<group>"; };
+		5C7F37E341F87D82CA840324 /* MatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchView.swift; sourceTree = "<group>"; };
+		5D7E4B9317F8B5C4BFE0D3DA /* UnitPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnitPanel.swift; sourceTree = "<group>"; };
+		6D74506F181AF470FA97D709 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		881375E64B29BC53B2F111C6 /* BoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardView.swift; sourceTree = "<group>"; };
+		8E43D3D31DE67E04E95DEF2B /* BoardLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardLayout.swift; sourceTree = "<group>"; };
+		970BA591FF381E896F626593 /* TacticalSquadSkirmish.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TacticalSquadSkirmish.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8EA0AE28E90AE99B4B5B4A6 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B392F9165299B457C6DB8EEB /* MatchModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchModel.swift; sourceTree = "<group>"; };
+		CEC1AD0456815C9DDF27DDB1 /* LANViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LANViews.swift; sourceTree = "<group>"; };
+		CF98B847BD942F2A7C24393A /* LogText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogText.swift; sourceTree = "<group>"; };
+		DD469B40C5CC715D8E08C560 /* Engine */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Engine; path = Engine; sourceTree = SOURCE_ROOT; };
+		E96BC358503FF6E3E2048819 /* MatchStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchStorage.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2B36F08BDBBC8471DF46D708 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EABA8B39339835D91FD791AA /* SkirmishEngine in Frameworks */,
+				A12680C82A646C1503FAB4CF /* SkirmishLAN in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		68915F04E0DDC4C653F2F7F1 /* Board */ = {
+			isa = PBXGroup;
+			children = (
+				01F678C85A3F4F18AFF6122F /* BoardCanvas.swift */,
+				8E43D3D31DE67E04E95DEF2B /* BoardLayout.swift */,
+				881375E64B29BC53B2F111C6 /* BoardView.swift */,
+			);
+			path = Board;
+			sourceTree = "<group>";
+		};
+		6CA20AA048CE75E714A29DF6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6D74506F181AF470FA97D709 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		763CC782A677455EA8860D91 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				23B169CF5C6A21C436484D5C /* HomeView.swift */,
+				CEC1AD0456815C9DDF27DDB1 /* LANViews.swift */,
+				5C7F37E341F87D82CA840324 /* MatchView.swift */,
+				0A5DB92FAC0E34FD4DD0E58F /* RulesView.swift */,
+				4D5380334DCBC8AA5CB1A21C /* SetupViews.swift */,
+				5D7E4B9317F8B5C4BFE0D3DA /* UnitPanel.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		7DC40DC4291728D73C8BDCA5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6CA20AA048CE75E714A29DF6 /* Resources */,
+				B037E2421992BD557F8FE0DE /* Sources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8BC26BC6524FA4C358C43ABC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				970BA591FF381E896F626593 /* TacticalSquadSkirmish.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B037E2421992BD557F8FE0DE /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				CF98B847BD942F2A7C24393A /* LogText.swift */,
+				B392F9165299B457C6DB8EEB /* MatchModel.swift */,
+				E96BC358503FF6E3E2048819 /* MatchStorage.swift */,
+				46F1304A83BE47077C59D488 /* SkirmishApp.swift */,
+				A8EA0AE28E90AE99B4B5B4A6 /* Theme.swift */,
+				68915F04E0DDC4C653F2F7F1 /* Board */,
+				763CC782A677455EA8860D91 /* Screens */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		C0A8B5C4FD8AB4A3DECB48C7 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				DD469B40C5CC715D8E08C560 /* Engine */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		E1B84EC6B5541C89788E8D02 = {
+			isa = PBXGroup;
+			children = (
+				7DC40DC4291728D73C8BDCA5 /* App */,
+				C0A8B5C4FD8AB4A3DECB48C7 /* Packages */,
+				8BC26BC6524FA4C358C43ABC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		65E597C730482538FC7C5A49 /* TacticalSquadSkirmish */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA9C3CD3A0F457C20AB3F532 /* Build configuration list for PBXNativeTarget "TacticalSquadSkirmish" */;
+			buildPhases = (
+				19A0E94B9624F9911C61082B /* Sources */,
+				3FAA0B0BD29D966DA4172A7C /* Resources */,
+				2B36F08BDBBC8471DF46D708 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TacticalSquadSkirmish;
+			packageProductDependencies = (
+				E12B18C29C5C116DC5D92D95 /* SkirmishEngine */,
+				21DC4910F78C7B0E2D7B768F /* SkirmishLAN */,
+			);
+			productName = TacticalSquadSkirmish;
+			productReference = 970BA591FF381E896F626593 /* TacticalSquadSkirmish.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4A1B509219409FE0F43E3BDC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 131F786184110010C75FE624 /* Build configuration list for PBXProject "TacticalSquadSkirmish" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E1B84EC6B5541C89788E8D02;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A8DFFEC938D13E99585B7A58 /* XCLocalSwiftPackageReference "Engine" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8BC26BC6524FA4C358C43ABC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				65E597C730482538FC7C5A49 /* TacticalSquadSkirmish */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3FAA0B0BD29D966DA4172A7C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEAFAB0DBA62173BFB4AD836 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		19A0E94B9624F9911C61082B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E54E029ACA265B3018E8852B /* BoardCanvas.swift in Sources */,
+				C63E25E17752318A23C07553 /* BoardLayout.swift in Sources */,
+				22F4B9D1771576B7329959C8 /* BoardView.swift in Sources */,
+				3A21AE8F8EABBFE15C93AD19 /* HomeView.swift in Sources */,
+				6D3E0A58675936FE3873DF6E /* LANViews.swift in Sources */,
+				C6DCF589C838DF89CAA25064 /* LogText.swift in Sources */,
+				23D786A6E06AA3DD55B2AB44 /* MatchModel.swift in Sources */,
+				51ED98A0C8947B5955F14665 /* MatchStorage.swift in Sources */,
+				59D686E296A6B74A78B13E9D /* MatchView.swift in Sources */,
+				7EAC4CB74A85B395796C17B1 /* RulesView.swift in Sources */,
+				282FA2CC2A0BE9B298512611 /* SetupViews.swift in Sources */,
+				05487DE00E3A9EB99C95106C /* SkirmishApp.swift in Sources */,
+				F08FBD11EDEC850613647957 /* Theme.swift in Sources */,
+				ACE269AAB8A3A7AEAA164675 /* UnitPanel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9FCFD6BAD3054BA37C887A36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sausagerolls.TacticalSquadSkirmish;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BD7F87CB69858D16E0DE5683 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C5D0C5D11DBBB6E34653B0E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sausagerolls.TacticalSquadSkirmish;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D4413D7E2635C7D084C79942 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		131F786184110010C75FE624 /* Build configuration list for PBXProject "TacticalSquadSkirmish" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4413D7E2635C7D084C79942 /* Debug */,
+				BD7F87CB69858D16E0DE5683 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CA9C3CD3A0F457C20AB3F532 /* Build configuration list for PBXNativeTarget "TacticalSquadSkirmish" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C5D0C5D11DBBB6E34653B0E3 /* Debug */,
+				9FCFD6BAD3054BA37C887A36 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A8DFFEC938D13E99585B7A58 /* XCLocalSwiftPackageReference "Engine" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Engine;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		21DC4910F78C7B0E2D7B768F /* SkirmishLAN */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SkirmishLAN;
+		};
+		E12B18C29C5C116DC5D92D95 /* SkirmishEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SkirmishEngine;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4A1B509219409FE0F43E3BDC /* Project object */;
+}

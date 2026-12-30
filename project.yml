@@ -1,0 +1,49 @@
+name: TacticalSquadSkirmish
+options:
+  bundleIdPrefix: com.sausagerolls
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+packages:
+  SkirmishEngine:
+    path: Engine
+targets:
+  TacticalSquadSkirmish:
+    type: application
+    platform: iOS
+    sources: [App/Sources, App/Resources]
+    dependencies:
+      - package: SkirmishEngine
+        product: SkirmishEngine
+      - package: SkirmishEngine
+        product: SkirmishLAN
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sausagerolls.TacticalSquadSkirmish
+        SWIFT_VERSION: "6.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Squad Skirmish
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        ITSAppUsesNonExemptEncryption: false
+        NSBonjourServices: [_skirmish._tcp]
+        NSLocalNetworkUsageDescription: Finds and hosts matches with players near you. Nothing leaves your local network.
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+schemes:
+  TacticalSquadSkirmish:
+    build:
+      targets:
+        TacticalSquadSkirmish: all
