@@ -1,0 +1,16 @@
+{
+  "name": "@skirmish/server",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/main.ts",
+    "start": "node src/main.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "@skirmish/shared": "workspace:*",
+    "fastify": "^5.12.10"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  // No DOM lib and no Node types: this package must run on any client.
+  "extends": "../../tsconfig.base.json",
+  "include": ["src"]
+}
