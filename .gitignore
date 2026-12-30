@@ -3,3 +3,9 @@
 .swiftpm/
 DerivedData/
 xcuserdata/
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aab

@@ -1,6 +1,6 @@
 /// What one player is allowed to know. This is all that a screen, or another
 /// device in a LAN match, ever receives.
-public struct PlayerView: Codable, Sendable, TileSource {
+public struct PlayerView: Codable, Sendable, Equatable, TileSource {
     public let side: Side
     /// By `Side.rawValue`.
     public let names: [String]

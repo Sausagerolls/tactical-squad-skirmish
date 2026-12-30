@@ -14,6 +14,9 @@ that service.
 Each message is a four-byte big-endian length, followed by that many bytes of
 UTF-8 JSON. The limit is 1 MiB.
 
+A message of length 0 is a heartbeat. Each side sends one every 5 seconds, and
+closes the connection when it hears nothing for 15 seconds.
+
 Enums use the Swift `Codable` form: an object with one key, which is the case
 name. Values without a label are named `_0`, `_1` and so on. Fields that are nil
 are left out, except inside `tiles`, where they are `null`.
@@ -38,7 +41,8 @@ Host to guest:
 ```
 
 `refused` is `differentVersion`, `busy`, `declined` or `invalidSquad`. The fields
-of a view are in `Engine/Sources/SkirmishEngine/PlayerView.swift`.
+of a view are in `Engine/Sources/SkirmishEngine/PlayerView.swift`, and
+`Fixtures/matches.json` has complete examples.
 
 ## Flow
 

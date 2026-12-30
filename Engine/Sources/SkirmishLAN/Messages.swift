@@ -7,6 +7,8 @@ public enum LANProtocol {
     public static let serviceType = "_skirmish._tcp"
     static let maxMessageBytes = 1 << 20
     static let maxNameLength = 24
+    static let heartbeatInterval = Duration.seconds(5)
+    static let silenceLimit = Duration.seconds(15)
 }
 
 /// Guest to host.
